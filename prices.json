@@ -407,17 +407,6 @@
     ]
   },
   {
-    "name": "Pupiņas Rimi melnās 400g/240g",
-    "unit": "",
-    "category": "meat",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 0.99
-      }
-    ]
-  },
-  {
     "name": "Tomātu mērce Spilva 510g",
     "unit": "2,84 €/kg",
     "category": "meat",
@@ -425,6 +414,17 @@
       {
         "store": "rimi",
         "price": 2.84
+      }
+    ]
+  },
+  {
+    "name": "Pupiņas Rimi melnās 400g/240g",
+    "unit": "",
+    "category": "meat",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 0.99
       }
     ]
   },
@@ -484,13 +484,13 @@
     ]
   },
   {
-    "name": "Pupiņas Rimi tomātu mercē 400g/200g",
-    "unit": "",
+    "name": "Makaroni Dobele Nr.7 Spaghetti 500g",
+    "unit": "1,58 €/kg",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 1.09
+        "price": 1.58
       }
     ]
   },
@@ -759,17 +759,6 @@
     ]
   },
   {
-    "name": "Cāļu krūtiņas filejas Rimi 500g",
-    "unit": "",
-    "category": "drinks",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 3.59
-      }
-    ]
-  },
-  {
     "name": "Cāļu mazās filejas RIMI 400g",
     "unit": "",
     "category": "drinks",
@@ -777,6 +766,17 @@
       {
         "store": "rimi",
         "price": 3.19
+      }
+    ]
+  },
+  {
+    "name": "Cāļu krūtiņas filejas Rimi 500g",
+    "unit": "",
+    "category": "drinks",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 3.59
       }
     ]
   },
@@ -792,6 +792,17 @@
     ]
   },
   {
+    "name": "Liellopa maltā gaļa Rimi 400g",
+    "unit": "",
+    "category": "drinks",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 4.29
+      }
+    ]
+  },
+  {
     "name": "Cīsiņi Mini bez apvalka 450g",
     "unit": "",
     "category": "drinks",
@@ -799,6 +810,17 @@
       {
         "store": "rimi",
         "price": 2.49
+      }
+    ]
+  },
+  {
+    "name": "Fileja tītara gaļas šķēlēs 105g",
+    "unit": "",
+    "category": "drinks",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 1.79
       }
     ]
   },
@@ -814,13 +836,13 @@
     ]
   },
   {
-    "name": "Fileja tītara gaļas šķēlēs 105g",
+    "name": "Cūkgaļas karbonāde bez kaula kg",
     "unit": "",
     "category": "drinks",
     "prices": [
       {
         "store": "rimi",
-        "price": 1.79
+        "price": 4.99
       }
     ]
   },
@@ -887,28 +909,6 @@
       {
         "store": "rimi",
         "price": 1.59
-      }
-    ]
-  },
-  {
-    "name": "Cūkas cauraudzis Mājas gaumē kūpināts kg",
-    "unit": "0.3",
-    "category": "drinks",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 12.29
-      }
-    ]
-  },
-  {
-    "name": "Cāļu krūtiņas filejas gabaliņi Rimi 400g",
-    "unit": "",
-    "category": "drinks",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 2.69
       }
     ]
   }
