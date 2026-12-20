@@ -88,13 +88,13 @@
     ]
   },
   {
-    "name": "Pilnpiena biezpiens Valmiera 9% 180g",
+    "name": "Majonēze Francis Provansas 250g",
     "unit": "",
     "category": "dairy",
     "prices": [
       {
         "store": "rimi",
-        "price": 1.59
+        "price": 0.79
       }
     ]
   },
@@ -110,18 +110,18 @@
     ]
   },
   {
-    "name": "Graudainais biezpiens Rimi 160g",
+    "name": "Pilnpiena biezpiens Valmiera 9% 180g",
     "unit": "",
     "category": "dairy",
     "prices": [
       {
         "store": "rimi",
-        "price": 0.79
+        "price": 1.59
       }
     ]
   },
   {
-    "name": "Majonēze Francis Provansas 250g",
+    "name": "Graudainais biezpiens Rimi 160g",
     "unit": "",
     "category": "dairy",
     "prices": [
@@ -154,13 +154,13 @@
     ]
   },
   {
-    "name": "Olas Balticovo brīv.vis.A/LM Nr.1 10gab.",
+    "name": "Olas Rimi kūtī dētas A/M Nr.2 15 gab.",
     "unit": "",
     "category": "dairy",
     "prices": [
       {
         "store": "rimi",
-        "price": 3.29
+        "price": 2.99
       }
     ]
   },
@@ -275,6 +275,17 @@
     ]
   },
   {
+    "name": "Rudzu formas maize Rimi Beķera 600g",
+    "unit": "",
+    "category": "bread",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 0.68
+      }
+    ]
+  },
+  {
     "name": "Ciabatta Latvijas Maiznieks tumšā 250g",
     "unit": "",
     "category": "bread",
@@ -286,13 +297,13 @@
     ]
   },
   {
-    "name": "Rudzu formas maize Rimi Beķera 600g",
+    "name": "Rudzu maize Zeltene sagriezta 800g",
     "unit": "",
     "category": "bread",
     "prices": [
       {
         "store": "rimi",
-        "price": 0.68
+        "price": 1.49
       }
     ]
   },
@@ -315,17 +326,6 @@
       {
         "store": "rimi",
         "price": 0.92
-      }
-    ]
-  },
-  {
-    "name": "Rudzu maize Zeltene sagriezta 800g",
-    "unit": "",
-    "category": "bread",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 1.49
       }
     ]
   },
@@ -407,13 +407,13 @@
     ]
   },
   {
-    "name": "Makaroni Dobele Nr.133 Fusilli 500g",
-    "unit": "",
+    "name": "Marinēti gurķi Spilva 6-9cm 670g/360g",
+    "unit": "4,58 €/kg",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 1.29
+        "price": 4.58
       }
     ]
   },
@@ -429,13 +429,13 @@
     ]
   },
   {
-    "name": "Marinēti gurķi Spilva 6-9cm 670g/360g",
-    "unit": "4,58 €/kg",
+    "name": "Makaroni Dobele Nr.133 Fusilli 500g",
+    "unit": "",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 4.58
+        "price": 1.29
       }
     ]
   },
@@ -447,6 +447,17 @@
       {
         "store": "rimi",
         "price": 0.79
+      }
+    ]
+  },
+  {
+    "name": "Konservēti zaļie zirnīši Bonduelle 400g/265g",
+    "unit": "4,11 €/kg",
+    "category": "meat",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 4.11
       }
     ]
   },
@@ -469,17 +480,6 @@
       {
         "store": "rimi",
         "price": 1.19
-      }
-    ]
-  },
-  {
-    "name": "Konservēti zaļie zirnīši Bonduelle 400g/265g",
-    "unit": "4,11 €/kg",
-    "category": "meat",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 4.11
       }
     ]
   },
@@ -528,17 +528,6 @@
     ]
   },
   {
-    "name": "Šķiltavas PROflame EXPERT BBQ",
-    "unit": "",
-    "category": "vegetables",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 1.99
-      }
-    ]
-  },
-  {
     "name": "Grila iekurs, Fire & flame, balts 32gab.",
     "unit": "",
     "category": "vegetables",
@@ -546,6 +535,17 @@
       {
         "store": "rimi",
         "price": 2.29
+      }
+    ]
+  },
+  {
+    "name": "Šķiltavas PROflame EXPERT BBQ",
+    "unit": "",
+    "category": "vegetables",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 1.99
       }
     ]
   },
@@ -594,17 +594,6 @@
     ]
   },
   {
-    "name": "Kokogles Marienburg 20l",
-    "unit": "4,49 €/gab.",
-    "category": "vegetables",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 4.49
-      }
-    ]
-  },
-  {
     "name": "BBQ sērkociņi Rimi 45 gab.",
     "unit": "",
     "category": "vegetables",
@@ -612,6 +601,17 @@
       {
         "store": "rimi",
         "price": 1.29
+      }
+    ]
+  },
+  {
+    "name": "Kokogles Marienburg 20l",
+    "unit": "4,49 €/gab.",
+    "category": "vegetables",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 4.49
       }
     ]
   },
@@ -836,13 +836,13 @@
     ]
   },
   {
-    "name": "Atlantijas laša fileja kg",
-    "unit": "0.5",
+    "name": "Desa Artesan Fuet Select. by Rimi Spān. 160g",
+    "unit": "",
     "category": "drinks",
     "prices": [
       {
         "store": "rimi",
-        "price": 15.99
+        "price": 1.74
       }
     ]
   },
@@ -858,24 +858,13 @@
     ]
   },
   {
-    "name": "Cūkgaļas karbonāde bez kaula kg",
-    "unit": "",
+    "name": "Atlantijas laša fileja kg",
+    "unit": "0.5",
     "category": "drinks",
     "prices": [
       {
         "store": "rimi",
-        "price": 4.99
-      }
-    ]
-  },
-  {
-    "name": "Desa Artesan Fuet Select. by Rimi Spān. 160g",
-    "unit": "",
-    "category": "drinks",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 1.74
+        "price": 15.99
       }
     ]
   },
@@ -891,6 +880,17 @@
     ]
   },
   {
+    "name": "Cūkgaļas karbonāde bez kaula kg",
+    "unit": "",
+    "category": "drinks",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 4.99
+      }
+    ]
+  },
+  {
     "name": "Cāļa aknas RIMI Smart 450g",
     "unit": "",
     "category": "drinks",
@@ -902,13 +902,13 @@
     ]
   },
   {
-    "name": "Tītara krūt. filejas m. gaļa Rimi atdz. 500g",
+    "name": "Cāļa krūtiņas mazā fileja kg",
     "unit": "",
     "category": "drinks",
     "prices": [
       {
         "store": "rimi",
-        "price": 3.99
+        "price": 7.86
       }
     ]
   }
