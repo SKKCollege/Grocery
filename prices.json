@@ -110,17 +110,6 @@
     ]
   },
   {
-    "name": "Pilnpiena biezpiens Valmiera 9% 180g",
-    "unit": "",
-    "category": "dairy",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 1.59
-      }
-    ]
-  },
-  {
     "name": "Graudainais biezpiens Rimi 160g",
     "unit": "",
     "category": "dairy",
@@ -132,13 +121,13 @@
     ]
   },
   {
-    "name": "Grieķu jogurts Baltais bez piedevām 400g",
+    "name": "Pilnpiena biezpiens Valmiera 9% 180g",
     "unit": "",
     "category": "dairy",
     "prices": [
       {
         "store": "rimi",
-        "price": 1.75
+        "price": 1.59
       }
     ]
   },
@@ -150,6 +139,17 @@
       {
         "store": "rimi",
         "price": 1.81
+      }
+    ]
+  },
+  {
+    "name": "Grieķu jogurts Baltais bez piedevām 400g",
+    "unit": "",
+    "category": "dairy",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 1.75
       }
     ]
   },
@@ -331,34 +331,34 @@
   },
   {
     "name": "Sviesta pupiņas Rimi 400g/250g",
-    "unit": "",
+    "unit": "2,12 €/kg",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 0.89
+        "price": 2.12
       }
     ]
   },
   {
     "name": "Konservēta saldā kukurūza Rimi 165g/140g",
-    "unit": "",
+    "unit": "3,36 €/kg",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 0.79
+        "price": 3.36
       }
     ]
   },
   {
     "name": "Marinēti gurķi Rimi 3-6cm 670g/370g",
-    "unit": "",
+    "unit": "3,38 €/kg",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 2.09
+        "price": 3.38
       }
     ]
   },
@@ -385,13 +385,24 @@
     ]
   },
   {
-    "name": "Konservēti zaļie zirnīši Rimi 200g/140g",
-    "unit": "",
+    "name": "Marinēti gurķi Spilva 6-9cm 670g/360g",
+    "unit": "4,58 €/kg",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 0.79
+        "price": 4.58
+      }
+    ]
+  },
+  {
+    "name": "Konservēti zaļie zirnīši Rimi 200g/140g",
+    "unit": "3,36 €/kg",
+    "category": "meat",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 3.36
       }
     ]
   },
@@ -407,24 +418,13 @@
     ]
   },
   {
-    "name": "Marinēti gurķi Spilva 6-9cm 670g/360g",
-    "unit": "4,58 €/kg",
-    "category": "meat",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 4.58
-      }
-    ]
-  },
-  {
     "name": "Pupiņas Rimi melnās 400g/240g",
-    "unit": "",
+    "unit": "2,46 €/kg",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 0.99
+        "price": 2.46
       }
     ]
   },
@@ -440,17 +440,6 @@
     ]
   },
   {
-    "name": "Kviešu milti Ekstra 1kg",
-    "unit": "0,79 €/kg",
-    "category": "meat",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 0.79
-      }
-    ]
-  },
-  {
     "name": "Konservēti zaļie zirnīši Bonduelle 400g/265g",
     "unit": "4,11 €/kg",
     "category": "meat",
@@ -458,6 +447,17 @@
       {
         "store": "rimi",
         "price": 4.11
+      }
+    ]
+  },
+  {
+    "name": "Kviešu milti Ekstra 1kg",
+    "unit": "0,79 €/kg",
+    "category": "meat",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 0.79
       }
     ]
   },
@@ -473,13 +473,13 @@
     ]
   },
   {
-    "name": "Tomāti gabaliņos Rimi ar raudeni 400g",
-    "unit": "",
+    "name": "Pupiņas Rimi sarkanās 400g/240g",
+    "unit": "2,88 €/kg",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 1.19
+        "price": 2.88
       }
     ]
   },
@@ -627,17 +627,6 @@
     ]
   },
   {
-    "name": "Grila aizdedzinātājs Proflame PB_L025",
-    "unit": "",
-    "category": "vegetables",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 1.99
-      }
-    ]
-  },
-  {
     "name": "Koka skaidas Flash Whisky 550g GR24",
     "unit": "",
     "category": "vegetables",
@@ -645,6 +634,17 @@
       {
         "store": "rimi",
         "price": 9.99
+      }
+    ]
+  },
+  {
+    "name": "Grila aizdedzinātājs Proflame PB_L025",
+    "unit": "",
+    "category": "vegetables",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 1.99
       }
     ]
   },
@@ -781,17 +781,6 @@
     ]
   },
   {
-    "name": "Cāļu krūtiņas filejas Rimi kg",
-    "unit": "",
-    "category": "drinks",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 5.69
-      }
-    ]
-  },
-  {
     "name": "Liellopa maltā gaļa Rimi 400g",
     "unit": "",
     "category": "drinks",
@@ -858,17 +847,6 @@
     ]
   },
   {
-    "name": "Atlantijas laša fileja kg",
-    "unit": "0.5",
-    "category": "drinks",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 15.99
-      }
-    ]
-  },
-  {
     "name": "Cāļa stilbi Rimi bez locītavas 500g",
     "unit": "",
     "category": "drinks",
@@ -876,6 +854,17 @@
       {
         "store": "rimi",
         "price": 1.79
+      }
+    ]
+  },
+  {
+    "name": "Atlantijas laša fileja kg",
+    "unit": "0.5",
+    "category": "drinks",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 15.99
       }
     ]
   },
@@ -898,6 +887,17 @@
       {
         "store": "rimi",
         "price": 1.59
+      }
+    ]
+  },
+  {
+    "name": "Cāļu krūtiņas filejas gabaliņi Rimi 400g",
+    "unit": "",
+    "category": "drinks",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 2.69
       }
     ]
   },
