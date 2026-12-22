@@ -6,7 +6,7 @@
     "prices": [
       {
         "store": "rimi",
-        "price": 2.19
+        "price": 1.19
       }
     ]
   },
@@ -50,7 +50,7 @@
     "prices": [
       {
         "store": "rimi",
-        "price": 1.39
+        "price": 1.29
       }
     ]
   },
@@ -72,18 +72,7 @@
     "prices": [
       {
         "store": "rimi",
-        "price": 2.29
-      }
-    ]
-  },
-  {
-    "name": "Skābais krējums Smiltene 15% 400g",
-    "unit": "",
-    "category": "dairy",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 1.89
+        "price": 1.75
       }
     ]
   },
@@ -95,6 +84,17 @@
       {
         "store": "rimi",
         "price": 0.79
+      }
+    ]
+  },
+  {
+    "name": "Skābais krējums Smiltene 15% 400g",
+    "unit": "",
+    "category": "dairy",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 1.89
       }
     ]
   },
@@ -127,7 +127,18 @@
     "prices": [
       {
         "store": "rimi",
-        "price": 1.59
+        "price": 0.99
+      }
+    ]
+  },
+  {
+    "name": "Olas Rimi kūtī dētas A/M Nr.2 15 gab.",
+    "unit": "",
+    "category": "dairy",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 2.99
       }
     ]
   },
@@ -143,24 +154,13 @@
     ]
   },
   {
-    "name": "Grieķu jogurts Baltais bez piedevām 400g",
+    "name": "Sviests Rimi 82% tauku 200g",
     "unit": "",
     "category": "dairy",
     "prices": [
       {
         "store": "rimi",
-        "price": 1.75
-      }
-    ]
-  },
-  {
-    "name": "Olas Rimi kūtī dētas A/M Nr.2 15 gab.",
-    "unit": "",
-    "category": "dairy",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 2.99
+        "price": 1.09
       }
     ]
   },
@@ -215,7 +215,7 @@
     "prices": [
       {
         "store": "rimi",
-        "price": 1.29
+        "price": 0.99
       }
     ]
   },
@@ -226,7 +226,7 @@
     "prices": [
       {
         "store": "rimi",
-        "price": 1.56
+        "price": 1.19
       }
     ]
   },
@@ -237,7 +237,7 @@
     "prices": [
       {
         "store": "rimi",
-        "price": 1.53
+        "price": 1.15
       }
     ]
   },
@@ -286,17 +286,6 @@
     ]
   },
   {
-    "name": "Ciabatta Latvijas Maiznieks tumšā 250g",
-    "unit": "",
-    "category": "bread",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 1.38
-      }
-    ]
-  },
-  {
     "name": "Rudzu maize Zeltene sagriezta 800g",
     "unit": "",
     "category": "bread",
@@ -304,6 +293,28 @@
       {
         "store": "rimi",
         "price": 1.49
+      }
+    ]
+  },
+  {
+    "name": "Ciabatta Latvijas Maiznieks tumšā 250g",
+    "unit": "",
+    "category": "bread",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 0.99
+      }
+    ]
+  },
+  {
+    "name": "Tostermaize Fazer Gardā mini 240g",
+    "unit": "",
+    "category": "bread",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 0.79
       }
     ]
   },
@@ -319,46 +330,35 @@
     ]
   },
   {
-    "name": "Tostermaize Fazer Gardā mini 240g",
-    "unit": "",
-    "category": "bread",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 0.92
-      }
-    ]
-  },
-  {
     "name": "Sviesta pupiņas Rimi 400g/250g",
-    "unit": "2,12 €/kg",
+    "unit": "",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 2.12
+        "price": 0.89
       }
     ]
   },
   {
     "name": "Konservēta saldā kukurūza Rimi 165g/140g",
-    "unit": "3,36 €/kg",
+    "unit": "",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 3.36
+        "price": 0.79
       }
     ]
   },
   {
     "name": "Marinēti gurķi Rimi 3-6cm 670g/370g",
-    "unit": "3,38 €/kg",
+    "unit": "",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 3.38
+        "price": 2.09
       }
     ]
   },
@@ -397,12 +397,12 @@
   },
   {
     "name": "Konservēti zaļie zirnīši Rimi 200g/140g",
-    "unit": "3,36 €/kg",
+    "unit": "",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 3.36
+        "price": 0.79
       }
     ]
   },
@@ -419,12 +419,23 @@
   },
   {
     "name": "Pupiņas Rimi melnās 400g/240g",
-    "unit": "2,46 €/kg",
+    "unit": "",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 2.46
+        "price": 0.99
+      }
+    ]
+  },
+  {
+    "name": "Konservēti zaļie zirnīši Bonduelle 400g/265g",
+    "unit": "4,11 €/kg",
+    "category": "meat",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 4.11
       }
     ]
   },
@@ -440,13 +451,13 @@
     ]
   },
   {
-    "name": "Konservēti zaļie zirnīši Bonduelle 400g/265g",
-    "unit": "4,11 €/kg",
+    "name": "Pupiņas Rimi sarkanās 400g/240g",
+    "unit": "2,88 €/kg",
     "category": "meat",
     "prices": [
       {
         "store": "rimi",
-        "price": 4.11
+        "price": 2.88
       }
     ]
   },
@@ -469,17 +480,6 @@
       {
         "store": "rimi",
         "price": 3.12
-      }
-    ]
-  },
-  {
-    "name": "Pupiņas Rimi sarkanās 400g/240g",
-    "unit": "2,88 €/kg",
-    "category": "meat",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 2.88
       }
     ]
   },
@@ -539,17 +539,6 @@
     ]
   },
   {
-    "name": "Šķiltavas PROflame EXPERT BBQ",
-    "unit": "",
-    "category": "vegetables",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 1.99
-      }
-    ]
-  },
-  {
     "name": "Aizdedzinātāji PROflame EXPERT 32gb",
     "unit": "",
     "category": "vegetables",
@@ -557,6 +546,17 @@
       {
         "store": "rimi",
         "price": 1.49
+      }
+    ]
+  },
+  {
+    "name": "Šķiltavas PROflame EXPERT BBQ",
+    "unit": "",
+    "category": "vegetables",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 1.99
       }
     ]
   },
@@ -770,6 +770,17 @@
     ]
   },
   {
+    "name": "Cāļu krūtiņas filejas Rimi kg",
+    "unit": "",
+    "category": "drinks",
+    "prices": [
+      {
+        "store": "rimi",
+        "price": 5.69
+      }
+    ]
+  },
+  {
     "name": "Cāļu mazās filejas RIMI 400g",
     "unit": "",
     "category": "drinks",
@@ -804,12 +815,12 @@
   },
   {
     "name": "Fileja tītara gaļas šķēlēs 105g",
-    "unit": "",
+    "unit": "12,76 €/kg",
     "category": "drinks",
     "prices": [
       {
         "store": "rimi",
-        "price": 1.79
+        "price": 12.76
       }
     ]
   },
@@ -891,24 +902,13 @@
     ]
   },
   {
-    "name": "Cāļu krūtiņas filejas gabaliņi Rimi 400g",
+    "name": "Tītara krūt. filejas m. gaļa Rimi atdz. 500g",
     "unit": "",
     "category": "drinks",
     "prices": [
       {
         "store": "rimi",
-        "price": 2.69
-      }
-    ]
-  },
-  {
-    "name": "Cāļa krūtiņas mazā fileja kg",
-    "unit": "",
-    "category": "drinks",
-    "prices": [
-      {
-        "store": "rimi",
-        "price": 7.86
+        "price": 3.99
       }
     ]
   }
